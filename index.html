@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="hy">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build | Ժամանակակից Շինարարություն և Նախագծում</title>
+    <meta name="description"
+        content="Vanadzor Build - Բարձրորակ շինարարություն, ճարտարապետական նախագծում և վերանորոգում: Հաշվարկեք ձեր նախագծի արժեքը մեր ինտերակտիվ հաշվիչով:">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" id="logo-link">
+                <i class="fa-solid fa-helmet-safety logo-icon"></i>
+                <span>Vanadzor <span class="text-accent">Build</span></span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#" class="nav-link active" id="nav-home">Գլխավոր</a>
+                <a href="#services" class="nav-link" id="nav-services">Ծառայություններ</a>
+                <a href="#projects" class="nav-link" id="nav-projects">Նախագծեր</a>
+                <a href="#calculator" class="nav-link" id="nav-calc">Արժեքի Հաշվիչ</a>
+                <a href="#contact" class="nav-link" id="nav-contact">Կոնտակտ</a>
+                <a href="#contact" class="nav-btn" id="nav-cta-btn">Պատվիրել Զանգ</a>
+            </nav>
+
+            <button class="hamburger" id="hamburger-menu" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-bg"
+            style="background-image: linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.85)), url('images/hero.png');">
+        </div>
+        <div class="hero-content-wrapper">
+            <div class="hero-content">
+                <div class="badge animate-fade-in">
+                    <i class="fa-solid fa-star badge-icon"></i>
+                    <span>Շինարարության Ոլորտի Լիդեր</span>
+                </div>
+                <h1 class="hero-title animate-slide-up">Կառուցում ենք <br><span class="text-gradient">Վստահելի
+                        Ապագա</span></h1>
+                <p class="hero-text animate-slide-up-delayed">Vanadzor Build-ը համատեղում է նորարարական
+                    ճարտարապետությունը,
+                    ժամանակակից տեխնոլոգիաները և բարձրորակ վարպետությունը՝ ձեր երազանքների նախագծերը կատարյալ կյանքի
+                    կոչելու համար:</p>
+                <div class="hero-actions animate-slide-up-delayed-more">
+                    <a href="#projects" class="btn btn-primary" id="hero-primary-btn">
+                        <span>Մեր Նախագծերը</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#calculator" class="btn btn-secondary" id="hero-secondary-btn">
+                        <span>Արժեքի Հաշվիչ</span>
+                        <i class="fa-solid fa-calculator"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-features animate-fade-in-delayed">
+                <div class="feature-item">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div class="feature-info">
+                        <h3>100% Երաշխիք</h3>
+                        <p>Որակի բարձրագույն ստանդարտներ</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-business-time"></i>
+                    </div>
+                    <div class="feature-info">
+                        <h3>Ճշտապահություն</h3>
+                        <p>Նախագծերի ժամանակին հանձնում</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-users-gear"></i>
+                    </div>
+                    <div class="feature-info">
+                        <h3>Պրոֆեսիոնալներ</h3>
+                        <p>Փորձառու մասնագետների թիմ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services section-padding" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Մեր Ծառայությունները</span>
+                <h2 class="section-title">Ինչով կարող ենք օգնել Ձեզ</h2>
+                <div class="title-bar"></div>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card" id="service-1">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-compass-drafting"></i>
+                    </div>
+                    <h3 class="service-title">Նախագծում և Դիզայն</h3>
+                    <p class="service-desc">Ճարտարապետական նախագծում, 3D մոդելավորում և ինտերիերի/էքստերիերի ժամանակակից
+                        դիզայն լուծումներ:</p>
+                    <a href="#contact" class="service-link" id="service-link-1">Իմանալ Ավելին <i
+                            class="fa-solid fa-chevron-right"></i></a>
+                </div>
+
+                <div class="service-card" id="service-2">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-house-chimney-crack"></i>
+                    </div>
+                    <h3 class="service-title">Բնակելի Շինարարություն</h3>
+                    <p class="service-desc">Առանձնատների, քոթեջների և բնակելի համալիրների կառուցում զրոյից՝ բարձրակարգ
+                        նյութերով:</p>
+                    <a href="#contact" class="service-link" id="service-link-2">Իմանալ Ավելին <i
+                            class="fa-solid fa-chevron-right"></i></a>
+                </div>
+
+                <div class="service-card" id="service-3">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-building"></i>
+                    </div>
+                    <h3 class="service-title">Կոմերցիոն Շինարարություն</h3>
+                    <p class="service-desc">Գրասենյակային տարածքների, բիզնես կենտրոնների և առևտրային օբյեկտների
+                        արդյունավետ կառուցում:</p>
+                    <a href="#contact" class="service-link" id="service-link-3">Իմանալ Ավելին <i
+                            class="fa-solid fa-chevron-right"></i></a>
+                </div>
+
+                <div class="service-card" id="service-4">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-paint-roller"></i>
+                    </div>
+                    <h3 class="service-title">Վերանորոգում և Հարդարում</h3>
+                    <p class="service-desc">Բնակարանների և կոմերցիոն տարածքների եվրովերանորոգում, ներքին և արտաքին
+                        հարդարում:</p>
+                    <a href="#contact" class="service-link" id="service-link-4">Իմանալ Ավելին <i
+                            class="fa-solid fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects section-padding bg-light" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Մեր Պորտֆոլիոն</span>
+                <h2 class="section-title">Իրականացված Նախագծեր</h2>
+                <div class="title-bar"></div>
+            </div>
+
+            <div class="filter-controls" id="filter-controls">
+                <button class="filter-btn active" data-filter="all" id="btn-filter-all">Բոլորը</button>
+                <button class="filter-btn" data-filter="residential" id="btn-filter-res">Բնակելի</button>
+                <button class="filter-btn" data-filter="commercial" id="btn-filter-com">Կոմերցիոն</button>
+                <button class="filter-btn" data-filter="infrastructure" id="btn-filter-inf">Ինֆրաստրուկտուրա</button>
+            </div>
+
+            <div class="projects-grid" id="projects-grid">
+                <div class="project-card filter-item residential" id="proj-card-1">
+                    <div class="project-img-wrapper">
+                        <img src="images/residential.png" alt="Վիլլա Ապեքս" class="project-img">
+                        <div class="project-overlay">
+                            <span class="project-cat">Բնակելի</span>
+                            <h3 class="project-title">Վիլլա Ապեքս</h3>
+                            <div class="project-meta">
+                                <span><i class="fa-solid fa-location-dot"></i> ք․ Երևան, Վահագնի թաղամաս</span>
+                                <span><i class="fa-solid fa-maximize"></i> 350 քմ․</span>
+                            </div>
+                            <a href="#contact" class="project-details-btn" id="proj-detail-1">Պատվիրել Նմանատիպ <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card filter-item commercial" id="proj-card-2">
+                    <div class="project-img-wrapper">
+                        <img src="images/commercial.png" alt="Էթեր Թաուեր" class="project-img">
+                        <div class="project-overlay">
+                            <span class="project-cat">Կոմերցիոն</span>
+                            <h3 class="project-title">Էթեր Թաուեր Բիզնես Կենտրոն</h3>
+                            <div class="project-meta">
+                                <span><i class="fa-solid fa-location-dot"></i> ք․ Երևան, Կենտրոն</span>
+                                <span><i class="fa-solid fa-maximize"></i> 12,000 քմ․</span>
+                            </div>
+                            <a href="#contact" class="project-details-btn" id="proj-detail-2">Պատվիրել Նմանատիպ <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card filter-item infrastructure" id="proj-card-3">
+                    <div class="project-img-wrapper">
+                        <img src="images/infrastructure.png" alt="Ոսկե Կամուրջ" class="project-img">
+                        <div class="project-overlay">
+                            <span class="project-cat">Ինֆրաստրուկտուրա</span>
+                            <h3 class="project-title">Հրազդանի Կամուրջ</h3>
+                            <div class="project-meta">
+                                <span><i class="fa-solid fa-location-dot"></i> Հրազդանի կիրճ</span>
+                                <span><i class="fa-solid fa-maximize"></i> Երկարությունը՝ 450 մ․</span>
+                            </div>
+                            <a href="#contact" class="project-details-btn" id="proj-detail-3">Պատվիրել Նմանատիպ <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="calculator-section section-padding" id="calculator">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Արագ Հաշվարկ</span>
+                <h2 class="section-title">Ինտերակտիվ Արժեքի Հաշվիչ</h2>
+                <div class="title-bar"></div>
+            </div>
+
+            <div class="calculator-wrapper">
+                <div class="calculator-form" id="estimator-form">
+                    <h3 class="calc-form-title">Նախագծի Տվյալները</h3>
+
+                    <div class="form-group">
+                        <label for="calc-service"><i class="fa-solid fa-trowel-bricks"></i> Ծառայության Տեսակը</label>
+                        <select id="calc-service" class="form-control">
+                            <option value="residential" selected>Բնակելի Շինարարություն (Միջինը՝ 250,000 ֏ / քմ)
+                            </option>
+                            <option value="commercial">Կոմերցիոն Շինարարություն (Միջինը՝ 300,000 ֏ / քմ)</option>
+                            <option value="renovation">Տարածքի Վերանորոգում (Միջինը՝ 90,000 ֏ / քմ)</option>
+                            <option value="design">Ճարտարապետական Նախագծում (Միջինը՝ 15,000 ֏ / քմ)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label><i class="fa-solid fa-medal"></i> Նյութերի Որակը</label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="calc-quality" value="standard" checked>
+                                <span class="radio-custom"></span>
+                                <span>Ստանդարտ (x1.0)</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="calc-quality" value="premium">
+                                <span class="radio-custom"></span>
+                                <span>Պրեմիում (x1.3)</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="calc-quality" value="luxury">
+                                <span class="radio-custom"></span>
+                                <span>Լյուքս (x1.6)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="slider-header">
+                            <label for="calc-area"><i class="fa-solid fa-expand"></i> Մակերեսը (քմ)</label>
+                            <span class="slider-value" id="calc-area-val">150 քմ</span>
+                        </div>
+                        <input type="range" id="calc-area" min="30" max="1000" value="150" class="slider-control">
+                        <div class="slider-labels">
+                            <span>30 քմ</span>
+                            <span>500 քմ</span>
+                            <span>1000 քմ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calculator-result" id="estimator-result-card">
+                    <div class="result-header">
+                        <h3>Նախնական Հաշվարկ</h3>
+                        <p>Արժեքները ներառում են աշխատուժը և նյութերը</p>
+                    </div>
+
+                    <div class="result-price-box">
+                        <span class="price-title">Մոտավոր Արժեքը</span>
+                        <div class="price-val" id="total-price">37,500,000 ֏</div>
+                        <span class="price-currency">ՀՀ ԴՐԱՄ</span>
+                    </div>
+
+                    <div class="result-details">
+                        <div class="detail-row">
+                            <span>Մեկ քմ արժեքը՝</span>
+                            <strong id="price-per-sq">250,000 ֏</strong>
+                        </div>
+                        <div class="detail-row">
+                            <span>Մոտավոր ժամկետ՝</span>
+                            <strong id="completion-time">4-5 Ամիս</strong>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="btn btn-primary btn-block" id="calc-cta-btn">
+                        <span>Պատվիրել Հաշվարկը</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section section-padding bg-light" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Կապ Մեզ Հետ</span>
+                <h2 class="section-title">Սկսենք Ձեր Նախագիծը Միասին</h2>
+                <div class="title-bar"></div>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info-col" id="contact-info-panel">
+                    <h3 class="contact-info-title">Կոնտակտային Տվյալներ</h3>
+                    <p class="contact-info-desc">Մենք միշտ պատրաստ ենք պատասխանել Ձեր բոլոր հարցերին և տալ անվճար
+                        մասնագիտական խորհրդատվություն։</p>
+
+                    <div class="info-list">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>Հեռախոսահամար</h4>
+                                <a href="tel:+37410000000">+374 (10) 00-00-00</a>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>Էլ. Հասցե</h4>
+                                <a href="mailto:info@vanadzorbuild.am">info@vanadzorbuild.am</a>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>Հասցե</h4>
+                                <p>ՀՀ, ք. Երևան, Բաղրամյան պողոտա 24</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links-wrapper">
+                        <h4>Հետևեք Մեզ</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link" id="soc-fb" aria-label="Facebook"><i
+                                    class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="social-link" id="soc-ig" aria-label="Instagram"><i
+                                    class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-link" id="soc-in" aria-label="LinkedIn"><i
+                                    class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="social-link" id="soc-yt" aria-label="YouTube"><i
+                                    class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-col">
+                    <form id="contact-form" class="contact-form-element">
+                        <h3 class="form-title">Ուղարկել Հաղորդագրություն</h3>
+
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="form-name">Ձեր Անունը *</label>
+                                <input type="text" id="form-name" required placeholder="Անուն Ազգանուն"
+                                    class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-phone">Հեռախոսահամար *</label>
+                                <input type="tel" id="form-phone" required placeholder="+374 __ __ __"
+                                    class="form-control">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-email">Էլ. Փոստ</label>
+                            <input type="email" id="form-email" placeholder="example@mail.com" class="form-control">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-message">Հաղորդագրություն / Ծանոթագրություն *</label>
+                            <textarea id="form-message" rows="5" required
+                                placeholder="Մանրամասնեք Ձեր նախագիծը կամ հարցը..." class="form-control"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                            <span>Ուղարկել Հաղորդագրությունը</span>
+                        </button>
+
+                        <div class="form-success-message" id="form-success-msg" style="display: none;">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Շնորհակալություն: Ձեր հաղորդագրությունը հաջողությամբ ուղարկվեց: Մեր մասնագետը կկապնվի
+                                Ձեզ հետ շատ արագ:</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="footer-section">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <i class="fa-solid fa-helmet-safety logo-icon"></i>
+                        <span>Vanadzor <span class="text-accent">BUILD</span></span>
+                    </a>
+                    <p>Մենք կառուցում ենք վաղվա օրը՝ այսօր ապահովելով անթերի որակ և վստահություն յուրաքանչյուր
+                        մանրուքում:</p>
+                </div>
+
+                <div class="footer-nav-col">
+                    <h3>Արագ Հղումներ</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Գլխավոր</a></li>
+                        <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Ծառայություններ</a></li>
+                        <li><a href="#projects"><i class="fa-solid fa-chevron-right"></i> Նախագծեր</a></li>
+                        <li><a href="#calculator"><i class="fa-solid fa-chevron-right"></i> Արժեքի Հաշվիչ</a></li>
+                        <li><a href="#contact"><i class="fa-solid fa-chevron-right"></i> Կոնտակտներ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav-col">
+                    <h3>Ծառայություններ</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Բնակելի Շինարարություն</a>
+                        </li>
+                        <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Կոմերցիոն Շինարարություն</a>
+                        </li>
+                        <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Նախագծում և Դիզայն</a></li>
+                        <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Կապիտալ Վերանորոգում</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Vanadzor Build. Բոլոր իրավունքները պաշտպանված են:</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Գաղտնիության Քաղաքականություն</a>
+                    <a href="#">Օգտագործման Պայմաններ</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
